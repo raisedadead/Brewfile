@@ -40,16 +40,8 @@ brew "libunistring"
 brew "ncurses"
 # Library for command-line editing
 brew "readline"
-# Mozilla CA certificate store
-brew "ca-certificates"
-# C library implementing the SSH2 protocol
-brew "libssh2"
-# C library of Git core methods that is re-entrant and linkable
-brew "libgit2"
 # Regular expressions library
 brew "oniguruma"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Yet another cross-platform graphical process/system monitor
@@ -60,6 +52,8 @@ brew "brotli"
 brew "btop"
 # Asynchronous DNS library
 brew "c-ares"
+# Mozilla CA certificate store
+brew "ca-certificates"
 # Perl compatible regular expressions library with a new API
 brew "pcre2"
 # X.Org: Protocol Headers
@@ -78,6 +72,8 @@ brew "libxext"
 brew "certifi"
 # Manage your dotfiles across multiple diverse machines, securely
 brew "chezmoi"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Cut, copy, and paste anything, anywhere, all from the terminal
 brew "clipboard"
 # Cloudflare Tunnel client (formerly Argo Tunnel)
@@ -92,6 +88,8 @@ brew "coreutils"
 brew "cryptography"
 # HTTP/2 C Library
 brew "libnghttp2"
+# C library implementing the SSH2 protocol
+brew "libssh2"
 # Extremely Fast Compression algorithm
 brew "lz4"
 # General-purpose data compression with high compression ratio
@@ -112,6 +110,8 @@ brew "duti"
 brew "entr"
 # Command-line tool to interact with exercism.io
 brew "exercism"
+# C library of Git core methods that is re-entrant and linkable
+brew "libgit2"
 # Modern, maintained replacement for ls
 brew "eza"
 # Open-source framework for augmenting humans using AI
