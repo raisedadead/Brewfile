@@ -306,6 +306,8 @@ brew "shellspec"
 brew "shfmt"
 # Editor of encrypted files
 brew "sops"
+# Command-line interface for https://speedtest.net bandwidth tests
+brew "speedtest-cli"
 # Modern and pretty fancy file manager for the terminal
 brew "superfile"
 # Netcat-like tool over Tailscale's data plane, without its control plane
@@ -414,6 +416,7 @@ cask "elgato-stream-deck"
 cask "elgato-wave-link"
 # Web browser
 cask "firefox"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
 cask "font-symbols-only-nerd-font"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
