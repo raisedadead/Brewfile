@@ -446,10 +446,14 @@ cask "notion-calendar"
 cask "obsidian"
 # Replacement for Docker Desktop
 cask "orbstack"
+# Imaging utility to install operating systems to a microSD card
+cask "raspberry-pi-imager"
 # Control your tools with a few keystrokes
 cask "raycast"
 # Screenshot measurement and annotation tool
 cask "shottr"
+# App launcher/switcher
+cask "spacelauncher"
 # Music streaming service
 cask "spotify"
 # Mesh VPN based on WireGuard
