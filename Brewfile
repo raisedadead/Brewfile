@@ -26,6 +26,8 @@ brew "age"
 brew "ast-grep"
 # Improved shell history for zsh, bash, fish and nushell
 brew "atuin"
+# Build, manage and test your Auth0 integrations from the command-line
+brew "auth0"
 # Macro processing language
 brew "m4"
 # Automatic configure script builder
@@ -481,5 +483,6 @@ go "github.com/f1bonacc1/process-compose"
 go "honnef.co/go/tools/cmd/staticcheck"
 go "github.com/wailsapp/wails/v2/cmd/wails"
 go "github.com/caddyserver/xcaddy/cmd/xcaddy"
+cargo "netscanner"
 uv "mdformat", with: ["mdformat-frontmatter", "mdformat-gfm"]
 uv "skills-ref"
