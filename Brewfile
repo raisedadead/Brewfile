@@ -408,16 +408,12 @@ cask "cap"
 cask "claude"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
-# Elgato FACECAM configuration tool
-cask "elgato-camera-hub"
 # Control your Elgato key lights
 cask "elgato-control-center"
 # Assign keys, and then decorate and label them
 cask "elgato-stream-deck"
 # Software custom-built for content creation
 cask "elgato-wave-link"
-# Web browser
-cask "firefox"
 # Icon-only font providing Nerd Fonts symbols for terminal fallback
 cask "font-symbols-only-nerd-font"
 # Set of tools to manage resources and applications hosted on Google Cloud
@@ -434,8 +430,6 @@ cask "grok-bot"
 cask "hermes-desktop"
 # Open-source cross-platform alternative to AirDrop
 cask "localsend"
-# Intercept, modify, replay, save HTTP/S traffic
-cask "mitmproxy"
 # Deep clean, analyze, and optimize app
 cask "mole-app"
 # VPN client
