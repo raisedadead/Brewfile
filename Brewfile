@@ -426,8 +426,8 @@ cask "google-chrome"
 cask "google-drive"
 # AI teammates that work across your apps and tools
 cask "grok-bot"
-# Open-source desktop AI agent
-cask "hermes-desktop"
+# Speech to text application
+cask "handy"
 # Open-source cross-platform alternative to AirDrop
 cask "localsend"
 # Deep clean, analyze, and optimize app
@@ -442,8 +442,6 @@ cask "notion-calendar"
 cask "obsidian"
 # Replacement for Docker Desktop
 cask "orbstack"
-# Imaging utility to install operating systems to a microSD card
-cask "raspberry-pi-imager"
 # Control your tools with a few keystrokes
 cask "raycast"
 # Screenshot measurement and annotation tool
@@ -458,7 +456,6 @@ cask "tailscale-app"
 cask "whatsapp"
 # Multiplayer code editor
 cask "zed"
-mas "Command X", id: 6448461551
 mas "Dato", id: 1470584107
 mas "Hyperduck", id: 6444667067
 mas "Structured", id: 1499198946
