@@ -322,6 +322,8 @@ brew "tmux"
 brew "tree"
 # Parser generator tool
 brew "tree-sitter-cli"
+# Vulnerability scanner for container images, file systems, and Git repos
+brew "trivy"
 # Find and verify credentials
 brew "trufflehog"
 # Language Server Protocol implementation for TypeScript wrapping tsserver
@@ -408,6 +410,8 @@ cask "cap"
 cask "claude"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
+# Browser for AI agents to run web automation
+cask "ego-lite"
 # Control your Elgato key lights
 cask "elgato-control-center"
 # Assign keys, and then decorate and label them
