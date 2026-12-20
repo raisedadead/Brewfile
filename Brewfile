@@ -406,8 +406,6 @@ cask "android-platform-tools"
 cask "betterdisplay"
 # Screen recording software
 cask "cap"
-# Anthropic's official Claude AI desktop app
-cask "claude"
 # Anthropic's AI agent desktop app
 cask "claude-duet"
 # OpenAI's coding agent that runs in your terminal
