@@ -8,12 +8,10 @@ elif [[ $# -eq 0 && -t 0 && -t 1 ]]; then
     printf 'Install gum: brew install gum\n' >&2
     exit 1
   }
-  scope=$(gum choose --header 'Dump' Everything 'Skip App Store' 'Skip VS Code' 'Skip both')
+  scope=$(gum choose --header 'Dump' Everything 'Skip App Store')
   case "$scope" in
   Everything) ;;
   'Skip App Store') set -- --no-mas ;;
-  'Skip VS Code') set -- --no-vscode ;;
-  'Skip both') set -- --no-mas --no-vscode ;;
   *) exit 1 ;;
   esac
 fi

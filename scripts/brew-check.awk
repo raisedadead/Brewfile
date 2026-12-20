@@ -3,7 +3,6 @@ BEGIN {
     headings["Cask"] = "Casks"
     headings["App"] = "App Store"
     headings["Tap"] = "Taps"
-    headings["VSCode"] = "VS Code extensions"
     headings["Service"] = "Services to start"
 }
 
@@ -11,13 +10,13 @@ $0 == "brew bundle can't satisfy your Brewfile's dependencies." { next }
 $0 == "The Brewfile's dependencies are satisfied." { print "OK"; next }
 $0 == "Satisfy missing dependencies with `brew bundle install`." { action = 1; next }
 
-/^→ (Formula|Cask|App|Tap|Service|VSCode Extension) .+ needs to be (installed( or updated)?|started)\.$/ {
+/^→ (Formula|Cask|App|Tap|Service) .+ needs to be (installed( or updated)?|started)\.$/ {
     heading = headings[$2]
     if (!(heading in entries)) {
         order[++count] = heading
     }
     entry = $0
-    sub(/^→ (Formula|Cask|App|Tap|Service|VSCode Extension) /, "", entry)
+    sub(/^→ (Formula|Cask|App|Tap|Service) /, "", entry)
     sub(/ needs to be (installed( or updated)?|started)\.$/, "", entry)
     entries[heading] = entries[heading] "  " entry "\n"
     next

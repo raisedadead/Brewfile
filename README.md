@@ -12,7 +12,7 @@ Run `just` to list commands. Homebrew and Just are required. Pickers use Gum.
 | `just install-brewfile` | Install and upgrade Brewfile entries. |
 | `just dump` | Pick a scope in a terminal; otherwise dump everything. Back up the Brewfile first. |
 | `just dump --all` | Dump without a picker. |
-| `just dump --no-mas --no-vscode` | Dump without App Store apps or VS Code extensions. |
+| `just dump --no-mas` | Dump without App Store apps. |
 | `just check` | List missing or outdated Brewfile entries. Return failure if work is needed. |
 | `just drift` | Preview packages outside the Brewfile and removable cached files. Return failure if packages would be removed. |
 | `just update` | Update Homebrew metadata, then upgrade packages. |
