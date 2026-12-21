@@ -438,8 +438,6 @@ cask "localsend"
 cask "mole-app"
 # VPN client
 cask "mullvad-vpn"
-# App to write, plan, collaborate, and get organised
-cask "notion"
 # Calendar for professionals and teams
 cask "notion-calendar"
 # Knowledge base that works on top of a local folder of plain text Markdown files
