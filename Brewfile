@@ -10,6 +10,7 @@ tap "nikitabobko/tap"
 tap "oven-sh/bun"
 tap "raisedadead/tap"
 tap "rtk-ai/tap"
+tap "steipete/tap"
 tap "voidzero-dev/vite-plus", "https://github.com/voidzero-dev/vite-plus"
 tap "vultr/vultr-cli"
 # Run your GitHub Actions locally
@@ -388,6 +389,7 @@ brew "raisedadead/tap/aeroplace", trusted: true
 brew "raisedadead/tap/sketchyusage", trusted: true
 # Rust Token Killer - High-performance CLI proxy to minimize LLM token consumption
 brew "rtk-ai/tap/rtk", trusted: true
+brew "steipete/tap/remindctl", trusted: true
 # Unified toolchain for the web
 brew "voidzero-dev/vite-plus/vp"
 # Official command-line tool for Vultr services
