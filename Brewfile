@@ -123,8 +123,6 @@ brew "fastfetch"
 brew "fd"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
-# Fast and simple Node.js version manager
-brew "fnm"
 # Terminal JSON viewer
 brew "fx"
 # Command-line fuzzy finder written in Go
