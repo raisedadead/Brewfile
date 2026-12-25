@@ -387,6 +387,7 @@ brew "raisedadead/tap/aeroplace", trusted: true
 brew "raisedadead/tap/sketchyusage", trusted: true
 # Rust Token Killer - High-performance CLI proxy to minimize LLM token consumption
 brew "rtk-ai/tap/rtk", trusted: true
+# Fast CLI for Apple Reminders
 brew "steipete/tap/remindctl", trusted: true
 # Unified toolchain for the web
 brew "voidzero-dev/vite-plus/vp"
