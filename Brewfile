@@ -478,5 +478,7 @@ go "honnef.co/go/tools/cmd/staticcheck"
 go "github.com/wailsapp/wails/v2/cmd/wails"
 go "github.com/caddyserver/xcaddy/cmd/xcaddy"
 cargo "netscanner"
+cargo "rex-dossiers"
+cargo "rex-map"
 uv "mdformat", with: ["mdformat-frontmatter", "mdformat-gfm"]
 uv "skills-ref"
