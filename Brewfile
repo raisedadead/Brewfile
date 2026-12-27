@@ -185,8 +185,6 @@ brew "gnupg"
 brew "go"
 # Fast linters runner for Go
 brew "golangci-lint"
-# CLI for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more
-brew "googleworkspace-cli"
 # Deliver Go binaries as fast and easily as possible
 brew "goreleaser"
 # Make JSON greppable
@@ -425,8 +423,6 @@ cask "font-symbols-only-nerd-font"
 cask "gcloud-cli"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
-# Web browser
-cask "google-chrome"
 # Client for the Google Drive storage service
 cask "google-drive"
 # AI teammates that work across your apps and tools
@@ -464,6 +460,7 @@ mas "Hyperduck", id: 6444667067
 mas "Structured", id: 1499198946
 mas "Tot", id: 1491071483
 mas "Velja", id: 1607635845
+mas "Xcode", id: 497799835
 mas "Yubico Authenticator", id: 1497506650
 go "github.com/limoges/docker-credential-1password"
 go "golang.org/x/tools/gopls"
