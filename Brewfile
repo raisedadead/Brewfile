@@ -464,7 +464,6 @@ mas "Hyperduck", id: 6444667067
 mas "Structured", id: 1499198946
 mas "Tot", id: 1491071483
 mas "Velja", id: 1607635845
-mas "Xcode", id: 497799835
 mas "Yubico Authenticator", id: 1497506650
 go "github.com/limoges/docker-credential-1password"
 go "golang.org/x/tools/gopls"
