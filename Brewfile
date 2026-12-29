@@ -5,7 +5,6 @@ tap "deepanshumishraa/tap"
 tap "felixkratz/formulae", "https://github.com/FelixKratz/homebrew-formulae"
 tap "getsentry/tools"
 tap "hashicorp/tap"
-tap "lightpanda-io/browser"
 tap "nikitabobko/tap"
 tap "oven-sh/bun"
 tap "raisedadead/tap"
@@ -143,6 +142,8 @@ brew "gh"
 brew "git"
 # Syntax-highlighting pager for git and diff output
 brew "git-delta"
+# Git extension for versioning large files
+brew "git-lfs"
 # Library for decimal floating point arithmetic
 brew "mpdecimal"
 # Command-line interface for SQLite
@@ -201,10 +202,6 @@ brew "webp"
 brew "python@3.14"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
-# Self-improving AI agent that creates skills from experience
-brew "hermes-agent"
-# Client library for huggingface.co hub
-brew "hf"
 # Tools and libraries to manipulate images in select formats
 brew "imagemagick"
 # Lightweight and flexible command-line JSON processor
@@ -375,8 +372,6 @@ brew "getsentry/tools/sentry", trusted: true
 brew "hashicorp/tap/packer", trusted: true
 # Terraform
 brew "hashicorp/tap/terraform", trusted: true
-# Headless browser for AI agents and automation
-brew "lightpanda-io/browser/lightpanda", trusted: true
 # Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.
 brew "oven-sh/bun/bun", trusted: true
 # Places floating windows for the AeroSpace window manager
@@ -399,14 +394,10 @@ cask "1password-cli@beta"
 cask "nikitabobko/tap/aerospace", trusted: true
 # Android SDK component
 cask "android-platform-tools"
-# Terminal interface for Antigravity agents
-cask "antigravity-cli"
 # Display management tool
 cask "betterdisplay"
 # Screen recording software
 cask "cap"
-# Anthropic's AI agent desktop app
-cask "claude-duet"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
 # Browser for AI agents to run web automation
