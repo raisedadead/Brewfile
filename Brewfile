@@ -6,6 +6,7 @@ tap "felixkratz/formulae", "https://github.com/FelixKratz/homebrew-formulae"
 tap "getsentry/tools"
 tap "hashicorp/tap"
 tap "nikitabobko/tap"
+tap "openai/tools", trusted: { formulae: ["softnet"] }
 tap "oven-sh/bun"
 tap "raisedadead/tap"
 tap "rtk-ai/tap"
@@ -142,8 +143,6 @@ brew "gh"
 brew "git"
 # Syntax-highlighting pager for git and diff output
 brew "git-delta"
-# Git extension for versioning large files
-brew "git-lfs"
 # Library for decimal floating point arithmetic
 brew "mpdecimal"
 # Command-line interface for SQLite
@@ -152,6 +151,8 @@ brew "sqlite"
 brew "python@3.13"
 # Quickly rewrite git repository history
 brew "git-filter-repo"
+# Git extension for versioning large files
+brew "git-lfs"
 # Audit git repos for secrets
 brew "gitleaks"
 # Render markdown on the CLI
@@ -198,10 +199,6 @@ brew "hadolint"
 brew "helm"
 # Image format providing lossless and lossy compression for web images
 brew "webp"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.14"
-# Search tool like grep and The Silver Searcher
-brew "ripgrep"
 # Tools and libraries to manipulate images in select formats
 brew "imagemagick"
 # Lightweight and flexible command-line JSON processor
@@ -228,8 +225,6 @@ brew "libfido2"
 brew "libxfixes"
 # C library for reading, creating, and modifying zip archives
 brew "libzip"
-# CLI for the Linode API
-brew "linode-cli"
 # Curses-based tool for viewing and analyzing log files
 brew "lnav"
 # CLI for Node.js style checker and lint tool for Markdown files
@@ -274,6 +269,8 @@ brew "pnpm"
 brew "poppler"
 # Static type checker for Python
 brew "pyright"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.14"
 # Generic machine emulator and virtualizer
 brew "qemu"
 # Ruby version manager
@@ -282,6 +279,8 @@ brew "rbenv"
 brew "rclone"
 # SVG rendering tool and library
 brew "resvg"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
 # Tool for downloading RTMP streaming media
 brew "rtmpdump"
 # Extremely fast Python linter, written in Rust
@@ -362,8 +361,6 @@ brew "zsh-completions"
 brew "can1357/tap/omp", trusted: true
 # Generate images of code and terminal output.
 brew "charmbracelet/tap/freeze", trusted: true
-# Read PDFs, markdown files and web articles in the terminal, and review diffs
-brew "deepanshumishraa/tap/leaf", trusted: true
 # Custom macOS statusbar with shell plugin, interaction and graph support
 brew "felixkratz/formulae/sketchybar", trusted: true
 # Sentry command-line tool for error monitoring and debugging
@@ -372,6 +369,8 @@ brew "getsentry/tools/sentry", trusted: true
 brew "hashicorp/tap/packer", trusted: true
 # Terraform
 brew "hashicorp/tap/terraform", trusted: true
+# Run macOS and Linux VMs on Apple Hardware
+brew "openai/tools/tart", trusted: true
 # Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.
 brew "oven-sh/bun/bun", trusted: true
 # Places floating windows for the AeroSpace window manager
@@ -466,4 +465,3 @@ cargo "netscanner"
 cargo "rex-dossiers"
 cargo "rex-map"
 uv "mdformat", with: ["mdformat-frontmatter", "mdformat-gfm"]
-uv "skills-ref"
