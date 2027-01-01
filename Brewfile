@@ -395,6 +395,8 @@ cask "nikitabobko/tap/aerospace", trusted: true
 cask "android-platform-tools"
 # Display management tool
 cask "betterdisplay"
+# 3D creation suite
+cask "blender"
 # Screen recording software
 cask "cap"
 # OpenAI's coding agent that runs in your terminal
